@@ -1,0 +1,50 @@
+{
+  "name": "wan22_ti2v_5b",
+  "components": [
+    {
+      "attr": "dit",
+      "model_class": "openwam.model.video_backbone.wan.models.dit.WanModel",
+      "extra_kwargs": {
+        "has_image_input": false,
+        "patch_size": [
+          1,
+          2,
+          2
+        ],
+        "in_dim": 48,
+        "dim": 3072,
+        "ffn_dim": 14336,
+        "freq_dim": 256,
+        "text_dim": 4096,
+        "out_dim": 48,
+        "num_heads": 24,
+        "num_layers": 30,
+        "eps": 1e-06,
+        "seperated_timestep": true,
+        "require_clip_embedding": false,
+        "require_vae_embedding": false,
+        "fuse_vae_embedding_in_latents": true
+      }
+    },
+    {
+      "attr": "vae",
+      "model_class": "openwam.model.video_backbone.wan.models.vae.WanVideoVAE38",
+      "extra_kwargs": {}
+    },
+    {
+      "attr": "text_encoder",
+      "model_class": "openwam.model.video_backbone.wan.models.text_encoder.WanTextEncoder",
+      "extra_kwargs": {}
+    }
+  ],
+  "tokenizer": {
+    "class": "openwam.model.video_backbone.wan.models.text_encoder.HuggingfaceTokenizer",
+    "attr": "tokenizer",
+    "subdir": "tokenizer/google/umt5-xxl",
+    "path_kwarg": "name",
+    "kwargs": {
+      "seq_len": 512,
+      "clean": "whitespace"
+    }
+  }
+}

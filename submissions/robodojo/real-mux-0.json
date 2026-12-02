@@ -1,0 +1,30 @@
+{
+  "name": "MevoY-WAM-Mux-0",
+  "benchmark": "RoboDojo_real",
+  "policy_entry": "MevoY-WAM-Mux-0-Real",
+  "embodiments": [
+    "arx_x5",
+    "piper",
+    "piper_x"
+  ],
+  "action_type": "ee",
+  "xpolicylab_revision": "432f82b1758c5b1202e42a3dfe014546dbc50871",
+  "runtime_revision": "d8dd33d8576b475f5a5cdc6fb8ca902778a199b3",
+  "weights": {
+    "file": "model.safetensors",
+    "bytes": 12080281952,
+    "sha256": "1dde7cff093697d21698e693c263cac402179457c7211f97d3e981e6dfdbca5d",
+    "repository": "Midea-AIRC/MevoY-WAM",
+    "revision": "3dcf174bf399d40abe33ffd449b8dcff758ff6c4",
+    "path": "robodojo/MevoY-WAM-Mux-0/real/model.safetensors"
+  },
+  "inference": {
+    "denoising_mode": "sync",
+    "denoising_steps": 10,
+    "model_seed": 42,
+    "predicted_actions": 32,
+    "pose_frame": "per_arm_base",
+    "input_color_order": "rgb"
+  },
+  "organizer_verified": false
+}

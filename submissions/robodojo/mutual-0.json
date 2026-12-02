@@ -1,0 +1,33 @@
+{
+  "name": "MevoY-WAM-Mutual-0",
+  "benchmark": "RoboDojo simulation",
+  "embodiment": "arx_x5",
+  "action_type": "ee",
+  "evaluator_revision": "82e1ba3f323dccc851c730f960697050b2591a25",
+  "xpolicylab_revision": "432f82b1758c5b1202e42a3dfe014546dbc50871",
+  "runtime_revision": "d8dd33d8576b475f5a5cdc6fb8ca902778a199b3",
+  "adapter_sha256": "953e5228bc322eb794cb80553192eaafc5775deeaaaa6e609aea9bce39e74d64",
+  "weights": {
+    "repository": "Midea-AIRC/MevoY-WAM",
+    "path": "robodojo/MevoY-WAM-Mutual-0/model.safetensors",
+    "revision": "3dcf174bf399d40abe33ffd449b8dcff758ff6c4",
+    "bytes": 12042508064,
+    "sha256": "9664d67f835510b2aa04c11b4b747e360171662ed2c0671587af668e1d2e83d7"
+  },
+  "inference": {
+    "denoising_steps": 10,
+    "denoising_mode": "sync",
+    "model_seed": 42,
+    "predicted_actions": 32,
+    "input_color_order": "rgb"
+  },
+  "results": {
+    "file": "mutual-0-results.md",
+    "scope": "historical three-seed simulation result",
+    "complete": true,
+    "average_success_rate_percent": 10.26,
+    "average_score": 15.51
+  },
+  "organizer_verified": false,
+  "policy_sha256": "504749473d9bb1c6a16183e80210b8446651649844c437c09384ea6b0e224252"
+}

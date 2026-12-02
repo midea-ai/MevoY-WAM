@@ -1,0 +1,33 @@
+{
+  "name": "MevoY-WAM-Mux-0",
+  "benchmark": "RoboDojo simulation",
+  "embodiment": "arx_x5",
+  "action_type": "ee",
+  "evaluator_revision": "82e1ba3f323dccc851c730f960697050b2591a25",
+  "xpolicylab_revision": "432f82b1758c5b1202e42a3dfe014546dbc50871",
+  "runtime_revision": "d8dd33d8576b475f5a5cdc6fb8ca902778a199b3",
+  "adapter_sha256": "c27cefd9320b5d50fa552f6db510ea582f35704d78c25b5969aa5f0782ea62f2",
+  "weights": {
+    "repository": "Midea-AIRC/MevoY-WAM",
+    "path": "robodojo/MevoY-WAM-Mux-0/model.safetensors",
+    "revision": "3dcf174bf399d40abe33ffd449b8dcff758ff6c4",
+    "bytes": 12080281952,
+    "sha256": "036ce8ff26a22d98162bacd84585ae3add830b1e3e5a105b4c00d960ee5ff7d1"
+  },
+  "inference": {
+    "denoising_steps": 2,
+    "denoising_mode": "sync",
+    "model_seed": 42,
+    "predicted_actions": 32,
+    "input_color_order": "rgb"
+  },
+  "results": {
+    "file": "mux-0-seed0-results.json",
+    "scope": "historical seed-0 simulation result; seeds 1 and 2 pending",
+    "complete": false,
+    "seed_0_five_dimension_success_rate_percent": 15.216666666666667,
+    "seed_0_five_dimension_score": 22.006666666666668
+  },
+  "organizer_verified": false,
+  "policy_sha256": "504749473d9bb1c6a16183e80210b8446651649844c437c09384ea6b0e224252"
+}
